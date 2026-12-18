@@ -1,0 +1,4 @@
+{"event_id":"evt_001","session_id":"session_101","timestamp":"2026-12-18T10:00:00Z","event_type":"page_view","payload":{"page":"/home"}}
+{"event_id":"evt_002","session_id":"session_101","timestamp":"2026-12-18T10:01:00Z","event_type":"login","payload":{"user":"user_1"}}
+{"event_id":"evt_003","session_id":"session_102","timestamp":"2026-12-18T10:02:00Z","event_type":"page_view","payload":{"page":"/products"}}
+{"event_id":"evt_004","session_id":"session_101","timestamp":"2026-12-18T10:03:00Z","event_type":"purchase","payload":{"amount":500}}
